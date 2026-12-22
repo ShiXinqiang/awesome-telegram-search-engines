@@ -28,6 +28,8 @@
 - [TG 电子书 / 网盘 / 软件资源搜索指南](https://so.tgdaohang.cc/tg-resources/)
 - [繁體中文專版（港澳台 Telegram 搜尋）](https://so.tgdaohang.cc/zh-tw/)
 - [天智导航免登录网页版搜群](https://tgdaohang.cc/)
+- [2026 热门中文 Telegram 频道与群组总目录（200+ 实测活链分类直达）](https://tgdaohang.cc/channels)
+
 
 ## 免登录网页端与全球频道数据
 
