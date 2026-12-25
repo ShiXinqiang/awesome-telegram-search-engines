@@ -29,6 +29,8 @@
 - [繁體中文專版（港澳台 Telegram 搜尋）](https://so.tgdaohang.cc/zh-tw/)
 - [天智导航免登录网页版搜群](https://tgdaohang.cc/)
 - [2026 热门中文 Telegram 频道与群组总目录（200+ 实测活链分类直达）](https://tgdaohang.cc/channels)
+- [2026 快搜机器人 (@kuai) 官方入口与中文搜群教程](https://sites.google.com/view/kuaisou-bot-2026)
+- [2026 Telegram 中文群组与频道导航大全](https://sites.google.com/view/tg-zhongwen-qun-2026)
 
 
 ## 免登录网页端与全球频道数据
