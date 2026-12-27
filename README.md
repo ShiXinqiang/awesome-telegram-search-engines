@@ -13,6 +13,7 @@
 5. **#5 蚂蚁搜索 `@myss`**：稳定老牌电报找群机器人，支持关键词快速检索 → [立即使用蚂蚁搜索](https://t.me/antSeekBot?start=ref_NzIzNjkwNDQ)
 6. **#6 海搜 `@haisou`**：中文频道与网盘/资料群补充检索渠道 → [立即使用海搜](https://t.me/haisou?start=a_72369044)
 7. **#7 Super `@super`**：支持多维标签与频道内容检索 → [立即使用 Super](https://t.me/Super?start=ref-72369044)
+8. **秒搜 `@miao6bot`**：中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源。收录约 3,200万+ 公开帖子、1,100万+ 视频、13.5万+ 频道与群组 → [打开秒搜](https://t.me/miao6bot?start=seo) ｜ [网页版 miao6bot.cc](https://miao6bot.cc)
 
 详细 50 组关键词实测对比见：[快搜 vs 极搜 vs 搜搜实测对比](https://so.tgdaohang.cc/jiso-vs-soso/)
 
